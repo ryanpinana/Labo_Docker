@@ -10,6 +10,8 @@ services:
     volumes:
       - 'mysql-data:/var/lib/mysql'
     container_name: miodb-mysql
+    networks:
+      - net
 
   wweb:
     build: .  # usa il Dockerfile nella cartella attuale per fare la build
@@ -23,7 +25,12 @@ services:
       - DB_NAME=${STACK_DB_NAME}
     volumes:
       - .:/var/www/html
+    networks:
+      - net
     
+
+networks:
+  net:
 
 volumes:
   mysql-data: # volume creato in precedenza trami il comando docker volume create mysql-data
