@@ -2,8 +2,6 @@ name: stack-php-db
 services:
   db:
     image: 'mysql:latest'
-    ports:
-      - '3306:3306'
     environment:
       - MYSQL_PASSWORD=${STACK_DB_PASS}
       - MYSQL_USER=${STACK_DB_USER}
