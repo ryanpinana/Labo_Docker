@@ -23,8 +23,6 @@ services:
       - DB_USER=${STACK_DB_USER}
       - DB_PASS=${STACK_DB_PASS}
       - DB_NAME=${STACK_DB_NAME}
-    volumes:
-      - .:/var/www/html
     networks:
       - net
     
