@@ -17,7 +17,7 @@ services:
     build: .  # usa il Dockerfile nella cartella attuale per fare la build
     # image: miophp:1 # crea l'immagine usando l'istruzione build e da questo nome (non obbligatorio)
     ports:
-      - 8081:80
+      - ${PORT}:80
     environment:
       - DB_HOST=${STACK_DB_HOST}
       - DB_USER=${STACK_DB_USER}
